@@ -9,7 +9,7 @@
 
 ## About
 
-Personal portfolio for Gray Quick — multidisciplinary creative director and product designer based in Las Vegas. 15+ years spanning brand identity, UX strategy, campaign design, motion graphics, and entertainment marketing.
+Personal portfolio for Gray Quick — multidisciplinary creative director and product designer based in Las Vegas. Nearly 10 years spanning brand identity, UX strategy, campaign design, motion graphics, and entertainment marketing.
 
 Live site: **[grayquick.net](https://grayquick.net)**
 
